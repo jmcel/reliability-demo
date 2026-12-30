@@ -46,11 +46,11 @@ FALLBACKS = ("other", "insufficient_context")
 
 
 def shipped_prompt():
-    """Read the prompt out of classify() in transcript_solution.py.
+    """Read the prompt out of classify() in analysis.py.
 
     Importing that file would run the whole paid pipeline, so parse it instead.
     """
-    tree = ast.parse((folder / "transcript_solution.py").read_text(encoding="utf-8"))
+    tree = ast.parse((folder / "analysis.py").read_text(encoding="utf-8"))
     classify = next(node for node in tree.body
                     if isinstance(node, ast.FunctionDef) and node.name == "classify")
     # The solution branch holds the only non-empty prompt; the scaffold's is "".
