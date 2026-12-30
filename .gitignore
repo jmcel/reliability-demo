@@ -1,0 +1,38 @@
+# Credentials
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*
+.netrc
+
+# Claude
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Caches
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Python environments
+.venv/
+venv/
+
+# System and editor files
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.tmp
